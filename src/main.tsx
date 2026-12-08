@@ -7,7 +7,7 @@ import Challenge from "./components/Challenge.tsx";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="ReactOfCode">
       <Routes>
         <Route path="/" element={<App />} />
         <Route path="/:year/:day" element={<Challenge />} />
