@@ -1,0 +1,23 @@
+:root {
+  --item-color: 245 210 0;
+}
+
+.selector {
+  backdrop-filter: blur(50px);
+  display: flex;
+}
+
+.preItem,
+.postItem,
+.activeItem {
+  margin: 10px;
+}
+
+.preItem,
+.postItem {
+  color: rgba(var(--item-color) / 0.2);
+}
+
+.activeItem {
+  color: rgb(var(--item-color));
+}
