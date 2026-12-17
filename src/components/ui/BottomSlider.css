@@ -3,8 +3,16 @@
 }
 
 .selector {
-  backdrop-filter: blur(50px);
   display: flex;
+  align-items: center;
+}
+
+.items {
+  backdrop-filter: blur(50px);
+  border-radius: 10px;
+  border: 1px solid rgba(var(--item-color) / 0.1);
+  display: flex;
+  margin: 4px;
 }
 
 .preItem,
@@ -20,4 +28,11 @@
 
 .activeItem {
   color: rgb(var(--item-color));
+}
+
+button {
+  border-radius: 100%;
+  height: fit-content;
+  padding: 10px;
+  border: none;
 }

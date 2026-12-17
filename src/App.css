@@ -1,6 +1,6 @@
 .calendarMenu {
   height: 100vh;
-  max-width: 100vw;
+  max-width: 100vw;  
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
@@ -10,4 +10,9 @@
   text-align: center;
   justify-content: center;
   align-items: center;
+
+  .selector {
+    position: fixed;
+    bottom: 10px;
+  }
 }

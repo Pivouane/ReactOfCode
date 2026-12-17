@@ -1,8 +1,9 @@
 .calendarGrid {
   display: grid;
-  grid-template-columns: repeat(8, min-content);
+  grid-template-columns: repeat(8, auto);
   background-color: rgba(10, 10, 10, 0.3);
   backdrop-filter: blur(50px);
+  min-width: 50%;
 
   padding: 10px;
 
@@ -11,12 +12,15 @@
   div,
   a {
     cursor: default;
-    width: 4vw;
-    height: 4vw;
+    width: 5vw;
+    height: 5vw;
 
     display: flex;
     align-items: center;
     justify-content: center;
+
+    text-decoration: none;
+    color: inherit;
   }
 
   a.open {

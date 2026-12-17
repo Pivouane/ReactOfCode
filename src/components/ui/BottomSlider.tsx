@@ -46,18 +46,20 @@ function BottomSlider({ items, defaultIndex, loop = false, onChange }: BottomSli
   return (
     <div className="selector">
       <button onClick={previousIndex}>{"<"}</button>
+      <div className="items">
+
       {preActive.map((item, index) => (
         <div
-          key={"bottomslider-pre-section-" + index}
-          onClick={(e) => {
-            const newIndex = index;
-            setActiveIndex(newIndex);
-            onChange?.({
-              ...e,
-              newIndex,
-            });
-          }}
-          className="preItem"
+        key={"bottomslider-pre-section-" + index}
+        onClick={(e) => {
+          const newIndex = index;
+          setActiveIndex(newIndex);
+          onChange?.({
+            ...e,
+            newIndex,
+          });
+        }}
+        className="preItem"
         >
           {item}
         </div>
@@ -65,20 +67,21 @@ function BottomSlider({ items, defaultIndex, loop = false, onChange }: BottomSli
       <div className="activeItem">{items.at(activeIndex) ?? <div></div>}</div>
       {postActive.map((item, index) => (
         <div
-          key={"bottomslider-post-section-" + index}
-          onClick={(e) => {
-            const newIndex = index + preActive.length + 1;
-            setActiveIndex(newIndex);
+        key={"bottomslider-post-section-" + index}
+        onClick={(e) => {
+          const newIndex = index + preActive.length + 1;
+          setActiveIndex(newIndex);
             onChange?.({
               ...e,
               newIndex,
             });
           }}
           className="postItem"
-        >
+          >
           {item}
         </div>
       ))}
+      </div>
       <button onClick={nextIndex}>{">"}</button>
     </div>
   );
